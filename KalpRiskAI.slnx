@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="KalpRiskAI/KalpRiskAI.csproj" Id="a111440c-3b03-4367-b33a-135d978ddca1">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
